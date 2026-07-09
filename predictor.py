@@ -9,9 +9,9 @@ import tensorflow as tf
 CHAR_MAX_LEN = 200
 WORD_MAX_LEN = 50
 
-MODEL_PATH = "model/urlnet.keras"
-CHAR_TOKENIZER = "model/char_tokenizer.pkl"
-WORD_TOKENIZER = "model/word_tokenizer.pkl"
+MODEL_PATH = "urlnet.keras"
+CHAR_TOKENIZER = "char_tokenizer.pkl"
+WORD_TOKENIZER = "word_tokenizer.pkl"
 
 # -----------------------------
 # Load model once
